@@ -5,8 +5,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Abdullah Al Mamun - HR & Operations Professional. Professional portfolio by MJ Corporation.">
-  <title>Abdullah Al Mamun | MJ Corporation</title>
+  <meta name="description" content="Abdullah Al Mamun, MBA, HR & Operations Professional. Explore professional experience, expertise and career profile.">
+  <meta property="og:title" content="Abdullah Al Mamun | HR & Operations Professional">
+  <meta property="og:description" content="Professional Portfolio by MJ Corporation.">
+  <meta property="og:type" content="website">
+
+  <title>Abdullah Al Mamun | HR & Operations Professional</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,15 +21,14 @@
       --primary: #004AAD;
       --primary-dark: #003780;
       --primary-light: #EAF2FF;
-      --navy: #101D35;
+      --navy: #10213D;
       --bg: #FFFFFF;
       --bg-light: #F5F8FC;
-      --card: #FFFFFF;
       --text: #17243A;
       --muted: #66758A;
-      --border: #E6ECF3;
+      --border: #E5EBF3;
       --max: 1160px;
-      --shadow: 0 12px 35px rgba(16, 40, 80, .07);
+      --shadow: 0 12px 35px rgba(16,40,80,.07);
     }
 
     * {
@@ -63,13 +66,13 @@
       position: sticky;
       top: 0;
       z-index: 1000;
-      background: rgba(255,255,255,.94);
+      background: rgba(255,255,255,.96);
       backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--border);
     }
 
     .navbar {
-      min-height: 82px;
+      min-height: 80px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -79,21 +82,18 @@
     .brand {
       display: flex;
       align-items: center;
-      gap: 12px;
-      min-width: 0;
+      gap: 11px;
     }
 
     .company-logo {
-      width: 49px;
-      height: 49px;
+      width: 48px;
+      height: 48px;
       object-fit: contain;
-      display: block;
-      flex-shrink: 0;
     }
 
     .brand-name {
       color: #004AAD;
-      font-size: 21px;
+      font-size: 20px;
       font-weight: 800;
       letter-spacing: -.5px;
       white-space: nowrap;
@@ -102,14 +102,14 @@
     nav {
       display: flex;
       align-items: center;
-      gap: 27px;
+      gap: 23px;
     }
 
     nav a {
       color: #526176;
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 600;
-      transition: .25s ease;
+      transition: .25s;
     }
 
     nav a:hover {
@@ -118,21 +118,15 @@
 
     .nav-contact {
       background: var(--primary);
-      color: #fff !important;
-      padding: 11px 19px;
+      color: white !important;
+      padding: 10px 17px;
       border-radius: 7px;
-    }
-
-    .nav-contact:hover {
-      background: var(--primary-dark);
-      color: #fff !important;
     }
 
     .menu-btn {
       display: none;
       background: var(--bg-light);
       border: 1px solid var(--border);
-      color: var(--navy);
       padding: 8px 12px;
       border-radius: 8px;
       font-size: 21px;
@@ -142,59 +136,44 @@
     /* HERO */
 
     .hero {
-      position: relative;
-      overflow: hidden;
-      padding: 115px 0 110px;
       background:
-        radial-gradient(circle at 85% 15%, rgba(0,74,173,.09), transparent 28%),
-        linear-gradient(135deg, #F8FAFE 0%, #EDF4FF 100%);
+        radial-gradient(circle at 85% 20%, rgba(0,74,173,.10), transparent 30%),
+        linear-gradient(135deg,#F8FAFE,#EDF4FF);
+      padding: 90px 0;
     }
 
-    .hero::after {
-      content: "";
-      position: absolute;
-      width: 350px;
-      height: 350px;
-      right: -120px;
-      bottom: -210px;
-      border: 1px solid rgba(0,74,173,.12);
-      border-radius: 50%;
-      box-shadow: 0 0 0 45px rgba(0,74,173,.025),
-                  0 0 0 90px rgba(0,74,173,.02);
-    }
-
-    .hero-content {
-      max-width: 850px;
-      position: relative;
-      z-index: 1;
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr .65fr;
+      align-items: center;
+      gap: 55px;
     }
 
     .eyebrow {
-      display: inline-block;
       color: var(--primary);
       text-transform: uppercase;
       letter-spacing: 2.5px;
       font-size: 11px;
       font-weight: 800;
-      margin-bottom: 20px;
+      margin-bottom: 17px;
     }
 
     .eyebrow::before {
       content: "";
       display: inline-block;
-      width: 25px;
+      width: 24px;
       height: 2px;
       background: var(--primary);
       vertical-align: middle;
-      margin-right: 10px;
+      margin-right: 9px;
     }
 
     h1 {
       color: var(--navy);
-      font-size: clamp(42px, 7vw, 76px);
-      line-height: 1.12;
-      letter-spacing: -3px;
-      margin-bottom: 24px;
+      font-size: clamp(42px,6vw,68px);
+      line-height: 1.13;
+      letter-spacing: -2.8px;
+      margin-bottom: 22px;
       font-weight: 800;
     }
 
@@ -202,80 +181,128 @@
       color: var(--primary);
     }
 
+    .hero-subtitle {
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 17px;
+      margin-bottom: 12px;
+    }
+
     .hero-description {
       color: var(--muted);
-      font-size: 17px;
-      max-width: 680px;
-      margin-bottom: 35px;
+      font-size: 15px;
+      max-width: 650px;
       line-height: 1.9;
+      margin-bottom: 29px;
     }
 
     .buttons {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
+      gap: 12px;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 14px 24px;
+      padding: 13px 21px;
       border-radius: 7px;
       font-weight: 700;
-      font-size: 13px;
-      transition: .3s ease;
+      font-size: 12px;
+      transition: .3s;
+      cursor: pointer;
     }
 
     .btn-primary {
       background: var(--primary);
-      color: #fff;
+      color: white;
       box-shadow: 0 7px 18px rgba(0,74,173,.17);
     }
 
     .btn-primary:hover {
       background: var(--primary-dark);
-      transform: translateY(-3px);
-      box-shadow: 0 10px 22px rgba(0,74,173,.22);
+      transform: translateY(-2px);
     }
 
     .btn-outline {
       border: 1px solid #C7D6EA;
+      background: white;
       color: var(--primary);
-      background: #fff;
     }
 
     .btn-outline:hover {
       background: var(--primary-light);
-      border-color: var(--primary);
     }
 
-    /* COMMON SECTION */
+    .profile-wrap {
+      display: flex;
+      justify-content: center;
+      position: relative;
+    }
+
+    .profile-frame {
+      width: min(100%,310px);
+      aspect-ratio: 4 / 5;
+      background: white;
+      padding: 10px;
+      border-radius: 18px;
+      border: 1px solid rgba(0,74,173,.14);
+      box-shadow: 0 22px 50px rgba(16,40,80,.14);
+      position: relative;
+      z-index: 1;
+    }
+
+    .profile-photo {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 11px;
+      background: #EAF2FF;
+    }
+
+    .profile-label {
+      position: absolute;
+      bottom: 25px;
+      left: -25px;
+      z-index: 2;
+      background: white;
+      border: 1px solid var(--border);
+      padding: 12px 17px;
+      border-radius: 9px;
+      box-shadow: var(--shadow);
+      font-size: 11px;
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    /* COMMON SECTIONS */
 
     section {
-      padding: 90px 0;
+      padding: 82px 0;
     }
 
     .section-heading {
-      margin-bottom: 40px;
+      margin-bottom: 38px;
     }
 
     .section-heading .eyebrow {
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     h2 {
       color: var(--navy);
-      font-size: clamp(28px, 4vw, 40px);
+      font-size: clamp(28px,4vw,39px);
       line-height: 1.25;
       letter-spacing: -1px;
-      font-weight: 800;
     }
 
     .section-description {
       color: var(--muted);
-      margin-top: 14px;
-      max-width: 700px;
+      margin-top: 12px;
+      max-width: 720px;
       font-size: 14px;
     }
 
@@ -284,20 +311,20 @@
     .about-grid {
       display: grid;
       grid-template-columns: 1.2fr .8fr;
-      gap: 25px;
+      gap: 24px;
     }
 
     .card {
-      background: var(--card);
+      background: white;
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 32px;
+      border-radius: 13px;
+      padding: 30px;
       box-shadow: var(--shadow);
     }
 
     .card p {
       color: var(--muted);
-      font-size: 14px;
+      font-size: 13px;
       line-height: 1.95;
     }
 
@@ -306,89 +333,79 @@
       font-weight: 700;
     }
 
-    .focus-title {
+    .card-title {
       color: var(--navy);
-      font-size: 18px;
-      margin-bottom: 18px;
+      font-size: 17px;
+      margin-bottom: 17px;
     }
 
     .focus-list {
       list-style: none;
       display: grid;
-      gap: 13px;
+      gap: 12px;
     }
 
     .focus-list li {
       color: var(--muted);
       font-size: 13px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
     }
 
     .focus-list li::before {
       content: "✓";
       color: var(--primary);
       font-weight: 800;
-      background: var(--primary-light);
-      width: 23px;
-      height: 23px;
-      border-radius: 50%;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
+      margin-right: 10px;
     }
 
     /* EXPERTISE */
 
-    .expertise-section {
+    .light-section {
       background: var(--bg-light);
     }
 
     .expertise-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
+      grid-template-columns: repeat(3,1fr);
+      gap: 18px;
     }
 
     .expertise-item {
-      background: #fff;
+      background: white;
       border: 1px solid var(--border);
-      border-radius: 13px;
-      padding: 28px;
-      transition: .3s ease;
+      border-radius: 12px;
+      padding: 26px;
+      transition: .3s;
     }
 
     .expertise-item:hover {
-      transform: translateY(-5px);
+      transform: translateY(-4px);
       border-color: rgba(0,74,173,.35);
       box-shadow: var(--shadow);
     }
 
     .expertise-icon {
-      width: 43px;
-      height: 43px;
+      width: 42px;
+      height: 42px;
+      background: var(--primary-light);
+      color: var(--primary);
+      border-radius: 9px;
       display: flex;
       align-items: center;
       justify-content: center;
-      border-radius: 10px;
-      background: var(--primary-light);
-      color: var(--primary);
-      font-size: 19px;
+      font-size: 13px;
       font-weight: 800;
-      margin-bottom: 20px;
+      margin-bottom: 17px;
     }
 
     .expertise-item h3 {
       color: var(--navy);
-      font-size: 16px;
-      margin-bottom: 10px;
+      font-size: 15px;
+      margin-bottom: 9px;
     }
 
     .expertise-item p {
       color: var(--muted);
-      font-size: 13px;
+      font-size: 12px;
       line-height: 1.85;
     }
 
@@ -396,36 +413,32 @@
 
     .experience-list {
       display: grid;
-      gap: 22px;
+      gap: 20px;
       max-width: 950px;
     }
 
     .experience-item {
-      position: relative;
-      border: 1px solid var(--border);
-      background: #fff;
-      padding: 28px 32px;
-      border-radius: 12px;
       border-left: 4px solid var(--primary);
+      background: white;
+      border-radius: 0 12px 12px 0;
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 26px 29px;
       box-shadow: var(--shadow);
-      transition: .3s ease;
-    }
-
-    .experience-item:hover {
-      transform: translateX(4px);
     }
 
     .experience-item h3 {
       color: var(--navy);
-      font-size: 19px;
+      font-size: 18px;
       margin-bottom: 5px;
     }
 
-    .experience-item .company {
+    .company {
       color: var(--primary);
-      font-size: 14px;
       font-weight: 700;
-      margin-bottom: 12px;
+      font-size: 13px;
+      margin-bottom: 10px;
     }
 
     .experience-item p {
@@ -434,109 +447,129 @@
       line-height: 1.9;
     }
 
-    /* APPROACH */
+    /* EDUCATION */
 
-    .approach-section {
-      background: var(--bg-light);
+    .education-card {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      background: white;
+      border: 1px solid var(--border);
+      padding: 28px;
+      border-radius: 13px;
+      box-shadow: var(--shadow);
+      max-width: 750px;
     }
+
+    .education-icon {
+      width: 55px;
+      height: 55px;
+      flex-shrink: 0;
+      background: var(--primary-light);
+      color: var(--primary);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 800;
+    }
+
+    .education-card h3 {
+      color: var(--navy);
+      font-size: 17px;
+    }
+
+    .education-card p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* APPROACH */
 
     .approach-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
+      grid-template-columns: repeat(3,1fr);
+      gap: 18px;
     }
 
     .approach-item {
-      padding: 30px;
+      background: white;
       border: 1px solid var(--border);
-      border-radius: 13px;
-      background: #fff;
-      transition: .3s ease;
-    }
-
-    .approach-item:hover {
-      box-shadow: var(--shadow);
-      transform: translateY(-4px);
+      border-radius: 12px;
+      padding: 26px;
     }
 
     .approach-number {
-      color: rgba(0,74,173,.18);
-      font-size: 35px;
+      color: rgba(0,74,173,.25);
+      font-size: 32px;
       font-weight: 800;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .approach-item h3 {
       color: var(--navy);
-      margin-bottom: 10px;
-      font-size: 16px;
+      font-size: 15px;
+      margin-bottom: 9px;
     }
 
     .approach-item p {
       color: var(--muted);
-      font-size: 13px;
+      font-size: 12px;
       line-height: 1.85;
     }
 
     /* CONTACT */
 
     .contact-box {
-      position: relative;
-      overflow: hidden;
-      background: linear-gradient(120deg, #003780, #0759BB);
-      border-radius: 17px;
-      padding: 60px 35px;
+      background: linear-gradient(120deg,#003780,#0759BB);
+      border-radius: 16px;
+      padding: 52px 25px;
       text-align: center;
-      box-shadow: 0 15px 40px rgba(0,74,173,.16);
-    }
-
-    .contact-box::before {
-      content: "";
-      position: absolute;
-      width: 280px;
-      height: 280px;
-      top: -160px;
-      right: -60px;
-      border: 1px solid rgba(255,255,255,.12);
-      border-radius: 50%;
-      box-shadow: 0 0 0 35px rgba(255,255,255,.035);
+      color: white;
     }
 
     .contact-box .eyebrow {
-      color: #BBD7FF;
+      color: #C6DCFF;
     }
 
     .contact-box .eyebrow::before {
-      background: #BBD7FF;
+      background: #C6DCFF;
     }
 
     .contact-box h2 {
-      color: #fff;
+      color: white;
     }
 
     .contact-box p {
-      color: rgba(255,255,255,.78);
-      margin: 16px auto 25px;
+      color: rgba(255,255,255,.8);
       max-width: 600px;
-      font-size: 14px;
+      margin: 13px auto 23px;
+      font-size: 13px;
     }
 
     .contact-email {
-      display: inline-block;
-      color: #fff;
+      display: block;
+      color: white;
       font-weight: 700;
-      font-size: 17px;
-      margin-bottom: 25px;
+      font-size: 16px;
+      margin-bottom: 23px;
     }
 
     .contact-box .btn-primary {
-      background: #fff;
+      background: white;
       color: var(--primary);
       box-shadow: none;
     }
 
-    .contact-box .btn-primary:hover {
-      background: #EAF2FF;
+    .contact-box .btn-outline {
+      background: transparent;
+      border-color: rgba(255,255,255,.55);
+      color: white;
+    }
+
+    .contact-box .buttons {
+      justify-content: center;
     }
 
     /* FOOTER */
@@ -544,62 +577,77 @@
     footer {
       background: #F8FAFD;
       border-top: 1px solid var(--border);
-      padding: 28px 0;
+      padding: 25px 0;
     }
 
     .footer-content {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 20px;
+      gap: 18px;
       flex-wrap: wrap;
     }
 
     .footer-brand {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
     }
 
     .footer-brand img {
-      width: 37px;
-      height: 37px;
+      width: 35px;
+      height: 35px;
       object-fit: contain;
     }
 
     .footer-brand span {
       color: #004AAD;
       font-weight: 800;
-      font-size: 16px;
-      letter-spacing: -.3px;
+      font-size: 15px;
     }
 
     footer p {
       color: var(--muted);
+      font-size: 11px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--primary);
       font-size: 12px;
+      font-weight: 600;
     }
 
     /* RESPONSIVE */
 
-    @media (max-width: 900px) {
+    @media(max-width:900px) {
       nav {
-        gap: 15px;
+        gap: 13px;
+      }
+
+      .hero-grid {
+        gap: 25px;
       }
 
       .expertise-grid,
       .approach-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2,1fr);
       }
     }
 
-    @media (max-width: 700px) {
+    @media(max-width:700px) {
       .navbar {
-        min-height: 72px;
+        min-height: 70px;
       }
 
       .company-logo {
-        width: 42px;
-        height: 42px;
+        width: 41px;
+        height: 41px;
       }
 
       .brand-name {
@@ -613,16 +661,16 @@
       nav {
         display: none;
         position: absolute;
-        top: 72px;
+        top: 70px;
         left: 0;
         right: 0;
         padding: 22px 5%;
-        background: #fff;
+        background: white;
         border-bottom: 1px solid var(--border);
-        box-shadow: 0 12px 20px rgba(0,0,0,.05);
+        box-shadow: var(--shadow);
         flex-direction: column;
         align-items: flex-start;
-        gap: 19px;
+        gap: 18px;
       }
 
       nav.active {
@@ -635,19 +683,38 @@
       }
 
       .hero {
-        padding: 80px 0 75px;
+        padding: 65px 0 55px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .hero-content {
+        order: 1;
+      }
+
+      .profile-wrap {
+        order: 0;
+      }
+
+      .profile-frame {
+        width: 210px;
+      }
+
+      .profile-label {
+        left: -12px;
+        bottom: 17px;
       }
 
       h1 {
+        font-size: 45px;
         letter-spacing: -1.8px;
       }
 
-      .hero-description {
-        font-size: 15px;
-      }
-
       section {
-        padding: 68px 0;
+        padding: 65px 0;
       }
 
       .about-grid,
@@ -657,15 +724,16 @@
       }
 
       .card {
-        padding: 24px;
+        padding: 23px;
       }
 
-      .experience-item {
-        padding: 24px 21px;
+      .education-card {
+        align-items: flex-start;
+        padding: 22px;
       }
 
       .contact-box {
-        padding: 42px 20px;
+        padding: 40px 20px;
       }
 
       .footer-content {
@@ -674,10 +742,8 @@
       }
     }
 
-    @media (prefers-reduced-motion: reduce) {
-      *,
-      *::before,
-      *::after {
+    @media(prefers-reduced-motion:reduce) {
+      *,*::before,*::after {
         scroll-behavior: auto !important;
         transition-duration: .01ms !important;
       }
@@ -707,8 +773,8 @@
         <a href="#about">About</a>
         <a href="#expertise">Expertise</a>
         <a href="#experience">Experience</a>
-        <a href="#approach">Approach</a>
-        <a href="#contact" class="nav-contact">Contact Me</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="nav-contact">Contact</a>
       </nav>
 
     </div>
@@ -716,34 +782,58 @@
 
   <main>
 
-    <!-- HERO SECTION -->
+    <!-- HERO -->
 
     <section class="hero" id="home">
-      <div class="container">
-        <div class="hero-content">
+      <div class="container hero-grid">
 
+        <div class="hero-content">
           <div class="eyebrow">Professional Portfolio</div>
 
-          <h1>
-            Abdullah Al <span>Mamun</span>
-          </h1>
+          <h1>Abdullah Al <span>Mamun</span></h1>
+
+          <div class="hero-subtitle">
+            HR & Operations Professional
+          </div>
 
           <p class="hero-description">
-            HR & Operations Professional focused on people management,
-            operational excellence, process improvement and organizational
-            development.
+            MBA-qualified professional with practical experience in
+            Human Resources, Administration and Business Operations.
+            Focused on people management, operational excellence,
+            structured processes and organizational development.
           </p>
 
           <div class="buttons">
-            <a href="#about" class="btn btn-primary">Explore My Profile</a>
-            <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            <a href="#experience" class="btn btn-primary">
+              Explore Experience
+            </a>
+
+            <a href="Abdullah-Al-Mamun-CV.pdf"
+               class="btn btn-outline"
+               target="_blank"
+               rel="noopener">
+              Download CV ↓
+            </a>
+          </div>
+        </div>
+
+        <div class="profile-wrap">
+          <div class="profile-frame">
+            <img
+              src="profile.jpg"
+              alt="Abdullah Al Mamun Professional Photo"
+              class="profile-photo">
           </div>
 
+          <div class="profile-label">
+            HR & OPERATIONS PROFESSIONAL
+          </div>
         </div>
+
       </div>
     </section>
 
-    <!-- ABOUT SECTION -->
+    <!-- ABOUT -->
 
     <section id="about">
       <div class="container">
@@ -752,8 +842,8 @@
           <div class="eyebrow">About Me</div>
           <h2>Professional Profile</h2>
           <p class="section-description">
-            A dedicated professional with practical experience in Human
-            Resources, Administration and Business Operations.
+            A dedicated professional with practical experience in
+            Human Resources, Administration and Business Operations.
           </p>
         </div>
 
@@ -762,8 +852,10 @@
           <div class="card">
             <p>
               I am <span class="highlight">Abdullah Al Mamun</span>,
-              an HR & Operations Professional with experience in managing
-              people, administrative functions and operational activities.
+              an HR & Operations Professional with an MBA and
+              experience in managing people, administrative functions
+              and operational activities.
+              <br><br>
               My professional focus is to build organized workflows,
               strengthen coordination and support business objectives
               through practical and structured execution.
@@ -774,7 +866,7 @@
           </div>
 
           <div class="card">
-            <h3 class="focus-title">Professional Focus</h3>
+            <h3 class="card-title">Professional Focus</h3>
 
             <ul class="focus-list">
               <li>Human Resources Management</li>
@@ -790,17 +882,17 @@
       </div>
     </section>
 
-    <!-- EXPERTISE SECTION -->
+    <!-- EXPERTISE -->
 
-    <section id="expertise" class="expertise-section">
+    <section id="expertise" class="light-section">
       <div class="container">
 
         <div class="section-heading">
           <div class="eyebrow">Core Competencies</div>
           <h2>Areas of Expertise</h2>
           <p class="section-description">
-            Key professional areas where I contribute to organizational
-            efficiency and business operations.
+            Key professional areas where I contribute to
+            organizational efficiency and business operations.
           </p>
         </div>
 
@@ -809,44 +901,50 @@
           <div class="expertise-item">
             <div class="expertise-icon">01</div>
             <h3>Human Resources</h3>
-            <p>Employee management, recruitment coordination, HR documentation and employee relations.</p>
+            <p>Employee management, recruitment coordination,
+              HR documentation and employee relations.</p>
           </div>
 
           <div class="expertise-item">
             <div class="expertise-icon">02</div>
             <h3>Administration</h3>
-            <p>Office administration, facility management, vendor coordination and administrative support.</p>
+            <p>Office administration, facility management,
+              vendor coordination and administrative support.</p>
           </div>
 
           <div class="expertise-item">
             <div class="expertise-icon">03</div>
             <h3>Operations Management</h3>
-            <p>Daily operational coordination, workflow monitoring and service delivery support.</p>
+            <p>Daily operational coordination, workflow
+              monitoring and service delivery support.</p>
           </div>
 
           <div class="expertise-item">
             <div class="expertise-icon">04</div>
             <h3>Policy & Compliance</h3>
-            <p>HR policies, attendance, leave management and organizational procedures.</p>
+            <p>HR policies, attendance, leave management
+              and organizational procedures.</p>
           </div>
 
           <div class="expertise-item">
             <div class="expertise-icon">05</div>
             <h3>Process Improvement</h3>
-            <p>Workflow development, reporting, documentation and operational efficiency.</p>
+            <p>Workflow development, reporting, documentation
+              and operational efficiency.</p>
           </div>
 
           <div class="expertise-item">
             <div class="expertise-icon">06</div>
             <h3>Coordination & Reporting</h3>
-            <p>Cross-functional communication, management reporting and stakeholder coordination.</p>
+            <p>Cross-functional communication, management
+              reporting and stakeholder coordination.</p>
           </div>
 
         </div>
       </div>
     </section>
 
-    <!-- EXPERIENCE SECTION -->
+    <!-- EXPERIENCE -->
 
     <section id="experience">
       <div class="container">
@@ -855,7 +953,8 @@
           <div class="eyebrow">Career Journey</div>
           <h2>Professional Experience</h2>
           <p class="section-description">
-            Professional experience across HR, administration and business operations.
+            Professional experience across HR, administration
+            and business operations.
           </p>
         </div>
 
@@ -865,9 +964,10 @@
             <h3>HR & Operations</h3>
             <div class="company">ClickEx Limited (Bili)</div>
             <p>
-              Worked across Human Resources and Operations, supporting
-              employee management, HR administration, office operations,
-              documentation, coordination and business support activities.
+              Worked across Human Resources and Operations,
+              supporting employee management, HR administration,
+              office operations, documentation, coordination
+              and business support activities.
             </p>
           </div>
 
@@ -875,8 +975,9 @@
             <h3>Earlier Professional Experience</h3>
             <div class="company">E-Post Software Limited</div>
             <p>
-              Developed practical experience in administrative coordination,
-              operational support and organizational activities.
+              Developed practical experience in administrative
+              coordination, operational support and organizational
+              activities.
             </p>
           </div>
 
@@ -884,17 +985,43 @@
       </div>
     </section>
 
-    <!-- APPROACH SECTION -->
+    <!-- EDUCATION -->
 
-    <section id="approach" class="approach-section">
+    <section id="education" class="light-section">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">Academic Background</div>
+          <h2>Education</h2>
+          <p class="section-description">
+            Academic qualification supporting my professional
+            knowledge and career development.
+          </p>
+        </div>
+
+        <div class="education-card">
+          <div class="education-icon">MBA</div>
+
+          <div>
+            <h3>Master of Business Administration (MBA)</h3>
+            <p>Postgraduate Academic Qualification</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- APPROACH -->
+
+    <section id="approach">
       <div class="container">
 
         <div class="section-heading">
           <div class="eyebrow">My Work Philosophy</div>
           <h2>Professional Approach</h2>
           <p class="section-description">
-            The principles that guide my professional responsibilities
-            and everyday work.
+            The principles that guide my professional
+            responsibilities and everyday work.
           </p>
         </div>
 
@@ -903,48 +1030,60 @@
           <div class="approach-item">
             <div class="approach-number">01</div>
             <h3>People First</h3>
-            <p>Building positive working relationships through communication, respect and accountability.</p>
+            <p>Building positive working relationships
+              through communication, respect and accountability.</p>
           </div>
 
           <div class="approach-item">
             <div class="approach-number">02</div>
             <h3>Structured Execution</h3>
-            <p>Maintaining organized processes, clear responsibilities and consistent follow-up.</p>
+            <p>Maintaining organized processes, clear
+              responsibilities and consistent follow-up.</p>
           </div>
 
           <div class="approach-item">
             <div class="approach-number">03</div>
             <h3>Continuous Improvement</h3>
-            <p>Identifying opportunities to improve workflows and strengthen operational performance.</p>
+            <p>Identifying opportunities to improve workflows
+              and strengthen operational performance.</p>
           </div>
 
         </div>
       </div>
     </section>
 
-    <!-- CONTACT SECTION -->
+    <!-- CONTACT -->
 
     <section id="contact">
       <div class="container">
 
         <div class="contact-box">
-          <div class="eyebrow">Contact</div>
+          <div class="eyebrow">Professional Contact</div>
           <h2>Let's Connect</h2>
 
           <p>
-            For professional communication, collaboration or business
-            inquiries, feel free to get in touch.
+            For professional communication, career opportunities,
+            collaboration or business inquiries, feel free to get in touch.
           </p>
 
-          <a class="contact-email" href="mailto:mamunkst2@gmail.com">
+          <a class="contact-email"
+             href="mailto:mamunkst2@gmail.com">
             mamunkst2@gmail.com
           </a>
 
-          <br>
+          <div class="buttons">
+            <a href="mailto:mamunkst2@gmail.com"
+               class="btn btn-primary">
+              Send Email
+            </a>
 
-          <a href="mailto:mamunkst2@gmail.com" class="btn btn-primary">
-            Send Email
-          </a>
+            <a href="https://www.linkedin.com/in/mamunkst"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-outline">
+              LinkedIn Profile ↗
+            </a>
+          </div>
         </div>
 
       </div>
@@ -962,8 +1101,16 @@
         <span>MJ Corporation</span>
       </a>
 
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/mamunkst"
+           target="_blank"
+           rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:mamunkst2@gmail.com">Email</a>
+      </div>
+
       <p>
-        © <span id="year"></span> Abdullah Al Mamun. All Rights Reserved.
+        © <span id="year"></span> Abdullah Al Mamun.
+        All Rights Reserved.
       </p>
 
     </div>
@@ -977,6 +1124,7 @@
 
     menuBtn.addEventListener("click", function () {
       const isOpen = mainNav.classList.toggle("active");
+
       menuBtn.setAttribute("aria-expanded", isOpen);
       menuBtn.textContent = isOpen ? "✕" : "☰";
     });
@@ -989,7 +1137,8 @@
       });
     });
 
-    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
   </script>
 
 </body>
